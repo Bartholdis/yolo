@@ -1,0 +1,8 @@
+path: C:/Users/Administrator/PycharmProjects/yolo_1/demo1/data/tube  # 可选根路径
+
+train: images/train
+val: images/val
+
+nc: 1
+names:
+  - tube
